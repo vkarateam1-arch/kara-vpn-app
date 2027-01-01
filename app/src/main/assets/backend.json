@@ -1,0 +1,14 @@
+{
+  "backends": [
+    "https://vkarateam1-arch.github.io/kara-backend-1",
+    "https://vkarateam1-arch.github.io/kara-backend-2",
+    "https://vkarateam1-arch.github.io/kara-backend-3"
+  ],
+  "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOOODaNvMRh5bhZheDXmtJ1FMiiBgji91u/J2Diy3hLsLDcXjMA6Tq0yTtMHQkKdGKJcaT2V4dj5YTLOJu1P5lQ==",
+  "publicKeys": [
+    "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEOOODaNvMRh5bhZheDXmtJ1FMiiBgji91u/J2Diy3hLsLDcXjMA6Tq0yTtMHQkKdGKJcaT2V4dj5YTLOJu1P5lQ==",
+    "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEU/wSBXVE+VlbRV8bCiai1hiAG1rb0Fl6+9aw4/WF/wGGboGePlVygEDoaoRBNoqjIXDiEpqEnVnPRRXIjfgmcw=="
+  ],
+  "apiKey": "",
+  "sourceUrl": "https://github.com/vkarateam1-arch"
+}

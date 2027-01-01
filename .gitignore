@@ -1,0 +1,24 @@
+# Build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Never commit signing material — it lives outside this tree (see README).
+*.jks
+*.keystore
+*.p12
+*.pem
+*keystore*README*
+signing.properties
+
+# signing secrets — never commit
+keystore.properties
+*.jks

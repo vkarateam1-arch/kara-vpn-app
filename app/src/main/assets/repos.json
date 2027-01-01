@@ -1,0 +1,15 @@
+[
+  {"name":"RadarHub DE · 827 زنده","url":"https://radarhub.top/by-country/germany.txt","format":"raw","priority":30,"interval_minutes":360},
+  {"name":"0xRadikal DE · تأیید سه‌گانه","url":"https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/Countries/Germany.txt","format":"raw","priority":28,"interval_minutes":15},
+  {"name":"Au1rxx DE · sing-box","url":"https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/singbox-DE.json","format":"singbox_json","priority":26,"interval_minutes":60},
+  {"name":"0xRadikal verified","url":"https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/configs_base64.txt","format":"base64","priority":24,"interval_minutes":15},
+  {"name":"0xRadikal fast","url":"https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt","format":"raw","priority":23,"interval_minutes":15},
+  {"name":"0xRadikal secure","url":"https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/configs.txt","format":"raw","priority":22,"interval_minutes":15},
+  {"name":"morpheusadam verified","url":"https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/verified.txt","format":"raw","priority":20,"interval_minutes":720},
+  {"name":"Diversan313 alive DE","url":"https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/DE/alive_DE.txt","format":"auto","priority":19,"interval_minutes":360},
+  {"name":"CAA-Family DE","url":"https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/DE.txt","format":"raw","priority":18,"interval_minutes":720},
+  {"name":"v2go DE","url":"https://raw.githubusercontent.com/Danialsamadi/v2go/main/Splitted-By-Country/DE.txt","format":"raw","priority":17,"interval_minutes":720},
+  {"name":"OpenRay DE","url":"https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/DE.txt","format":"raw","priority":16,"interval_minutes":360},
+  {"name":"noahclanman Germany","url":"https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/Countries/Germany.txt","format":"raw","priority":15,"interval_minutes":720},
+  {"name":"Argh94 Germany","url":"https://raw.githubusercontent.com/Argh94/V2RayAutoConfig/refs/heads/main/configs/Germany.txt","format":"raw","priority":10,"interval_minutes":720}
+]

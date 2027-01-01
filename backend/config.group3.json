@@ -1,0 +1,26 @@
+{
+  "vantage": "g3",
+  "min_pool_servers": 6,
+  "min_country_servers": 6,
+  "repos": [
+    "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/DE.txt",
+    "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/DE/alive_DE.txt",
+    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Splitted-By-Country/DE.txt",
+    "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/DE.txt",
+    "https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/Countries/Germany.txt"
+  ],
+  "source_poll": {
+    "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/DE.txt": 360,
+    "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/DE/alive_DE.txt": 360,
+    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Splitted-By-Country/DE.txt": 720,
+    "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/DE.txt": 720,
+    "https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/Countries/Germany.txt": 720
+  },
+  "source_reputation": {
+    "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/DE.txt": 0.7,
+    "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/DE/alive_DE.txt": 0.8,
+    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Splitted-By-Country/DE.txt": 0.75,
+    "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/splitted/by-country/DE.txt": 0.75,
+    "https://raw.githubusercontent.com/noahclanman/free-xray-gcp/main/output/Countries/Germany.txt": 0.7
+  }
+}

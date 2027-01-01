@@ -1,0 +1,44 @@
+services:
+  kalan-backend:
+    build: .
+    image: kalan-backend:latest
+    container_name: kalan-backend
+    restart: unless-stopped
+    environment:
+      # Set a long random token locally (never commit it); config.load() picks it up.
+      KALAN_ADMIN_TOKEN: ${KALAN_ADMIN_TOKEN:-}
+    ports:
+      # Bind to localhost only: put Caddy/nginx in front for public TLS (see deploy/).
+      - "127.0.0.1:8787:8787"
+    volumes:
+      - kalan-data:/app/data
+      - kalan-public:/app/public
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://127.0.0.1:8787/v1/health"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+
+  # Self-hosted uptime/status monitoring. First start: open
+  # http://127.0.0.1:3001 and create the admin account, then add monitors:
+  #   - HTTP(s) monitor -> backend /v1/health (expect 200)
+  #   - Push monitor    -> use its ping URL as KALAN_HEALTHCHECKS_URL for the
+  #                        backend service above (dead-man's switch per cycle)
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    container_name: uptime-kuma
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3001:3001"
+    volumes:
+      - uptime-kuma-data:/app/data
+    healthcheck:
+      test: ["CMD", "curl", "-fs", "http://127.0.0.1:3001/"]
+      interval: 60s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  kalan-data:
+  kalan-public:
+  uptime-kuma-data:

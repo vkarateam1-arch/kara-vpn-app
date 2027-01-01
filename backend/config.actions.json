@@ -1,0 +1,36 @@
+{
+  "data_dir": "data",
+  "public_dir": "public",
+  "singbox": "sing-box",
+  "curl": "curl",
+  "batch_size": 40,
+  "parallel": 12,
+  "max_candidates": 1200,
+  "active_pool_size": 360,
+  "pool_low_watermark": 240,
+  "pool_high_watermark": 480,
+  "proto_quota_cdn_pct": 25,
+  "proto_quota_udp_pct": 15,
+  "pool_size": 72,
+  "pool_valid_hours": 6,
+  "refresh_before_expiry_minutes": 90,
+  "source_workers": 4,
+  "max_pool_age_hours": 3,
+  "min_publish_checks": 6,
+  "min_pool_servers": 8,
+  "trusted_proxies": [
+    "127.0.0.1",
+    "::1"
+  ],
+  "min_score": 50,
+  "vantage": "github",
+  "peers": [],
+  "allowed_countries": [
+    "DE"
+  ],
+  "country_pool_size": 72,
+  "min_country_servers": 6,
+  "fetch_workers": 12,
+  "max_median_ms": 5000,
+  "max_p90_ms": 7000
+}
